@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sphere Globe</title>
+  <style>
+    /* (Optional) Project font */
+    @font-face {
+      font-family: 'PPMori';
+      src: url('./fonts/PPMori-Regular.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Base */
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      overflow: hidden; background: #000;
+      font-family: 'PPMori', system-ui, sans-serif;
+      -webkit-user-select: none; user-select: none;
+    }
+
+    /* Three.js container */
+    #three-container {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; /* let the canvas handle input */
+    }
+    canvas {
+      display: block;
+      pointer-events: auto;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="three-container"></div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
